@@ -1,0 +1,32 @@
+{
+ "custom_fields": [],
+ "custom_perms": [],
+ "doctype": "Employee Education",
+ "links": [],
+ "property_setters": [
+  {
+   "_assign": null,
+   "_comments": null,
+   "_liked_by": null,
+   "_user_tags": null,
+   "creation": "2026-12-11 10:10:16.111485",
+   "default_value": null,
+   "doc_type": "Employee Education",
+   "docstatus": 0,
+   "doctype_or_field": "DocField",
+   "field_name": "level",
+   "idx": 0,
+   "is_system_generated": 0,
+   "modified": "2026-12-11 10:10:16.111485",
+   "modified_by": "Administrator",
+   "module": null,
+   "name": "Employee Education-level-options",
+   "owner": "Administrator",
+   "property": "options",
+   "property_type": "Select",
+   "row_name": null,
+   "value": "\nSSS\nHSC\nUnder Graduate\nGraduate\nPost Graduate\n"
+  }
+ ],
+ "sync_on_migrate": 1
+}
